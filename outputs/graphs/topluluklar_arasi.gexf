@@ -1,0 +1,1186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-13">
+    <creator>NetworkX 3.6</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="n_pos" type="long" />
+      <attribute id="4" title="n_neg" type="long" />
+      <attribute id="5" title="neg_rate" type="double" />
+      <attribute id="6" title="neg_wilson_lo" type="double" />
+      <attribute id="7" title="pos_wilson_lo" type="double" />
+      <attribute id="8" title="relation" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="fandom" type="string" />
+      <attribute id="1" title="type" type="string" />
+      <attribute id="2" title="size" type="long" />
+    </attributes>
+    <nodes>
+      <node id="0" label="0">
+        <attvalues>
+          <attvalue for="0" value="BTS / EXO" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="88" />
+        </attvalues>
+      </node>
+      <node id="1" label="1">
+        <attvalues>
+          <attvalue for="0" value="BTS (ARMY)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="55" />
+        </attvalues>
+      </node>
+      <node id="2" label="2">
+        <attvalues>
+          <attvalue for="0" value="Genel K-pop" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="44" />
+        </attvalues>
+      </node>
+      <node id="3" label="3">
+        <attvalues>
+          <attvalue for="0" value="BTS (ARMY)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="43" />
+        </attvalues>
+      </node>
+      <node id="4" label="4">
+        <attvalues>
+          <attvalue for="0" value="Stray Kids (STAY)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="40" />
+        </attvalues>
+      </node>
+      <node id="5" label="5">
+        <attvalues>
+          <attvalue for="0" value="Genel K-pop" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="39" />
+        </attvalues>
+      </node>
+      <node id="6" label="6">
+        <attvalues>
+          <attvalue for="0" value="BTS ve BLACKPINK" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="35" />
+        </attvalues>
+      </node>
+      <node id="7" label="7">
+        <attvalues>
+          <attvalue for="0" value="BTS ve BLACKPINK" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="34" />
+        </attvalues>
+      </node>
+      <node id="8" label="8">
+        <attvalues>
+          <attvalue for="0" value="Genel K-pop" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="33" />
+        </attvalues>
+      </node>
+      <node id="9" label="9">
+        <attvalues>
+          <attvalue for="0" value="NewJeans / HYBE" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="10" label="10">
+        <attvalues>
+          <attvalue for="0" value="Lizkook / BangtanPink" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="11" label="11">
+        <attvalues>
+          <attvalue for="0" value="Genel K-pop" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="32" />
+        </attvalues>
+      </node>
+      <node id="12" label="12">
+        <attvalues>
+          <attvalue for="0" value="BangtanPink / Taekook" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="31" />
+        </attvalues>
+      </node>
+      <node id="13" label="13">
+        <attvalues>
+          <attvalue for="0" value="BLACKPINK (Lisa) ve TWICE" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="14" label="14">
+        <attvalues>
+          <attvalue for="0" value="BLACKPINK (Jennie)" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="15" label="15">
+        <attvalues>
+          <attvalue for="0" value="Genel K-pop" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="24" />
+        </attvalues>
+      </node>
+      <node id="16" label="16">
+        <attvalues>
+          <attvalue for="0" value="EXO / BLACKPINK (Rosé)" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="22" />
+        </attvalues>
+      </node>
+      <node id="17" label="17">
+        <attvalues>
+          <attvalue for="0" value="NewJeans / HYBE" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="20" />
+        </attvalues>
+      </node>
+      <node id="18" label="18">
+        <attvalues>
+          <attvalue for="0" value="KATSEYE" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="18" />
+        </attvalues>
+      </node>
+      <node id="19" label="19">
+        <attvalues>
+          <attvalue for="0" value="BTS (ARMY)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="16" />
+        </attvalues>
+      </node>
+      <node id="20" label="20">
+        <attvalues>
+          <attvalue for="0" value="BLACKPINK (BLINK)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="15" />
+        </attvalues>
+      </node>
+      <node id="21" label="21">
+        <attvalues>
+          <attvalue for="0" value="LE SSERAFIM / HYBE" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="15" />
+        </attvalues>
+      </node>
+      <node id="22" label="22">
+        <attvalues>
+          <attvalue for="0" value="BTS" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="15" />
+        </attvalues>
+      </node>
+      <node id="23" label="23">
+        <attvalues>
+          <attvalue for="0" value="TWICE (Momo)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="14" />
+        </attvalues>
+      </node>
+      <node id="24" label="24">
+        <attvalues>
+          <attvalue for="0" value="Stray Kids (Felix)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="14" />
+        </attvalues>
+      </node>
+      <node id="25" label="25">
+        <attvalues>
+          <attvalue for="0" value="BTS (ARMY)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="14" />
+        </attvalues>
+      </node>
+      <node id="26" label="26">
+        <attvalues>
+          <attvalue for="0" value="BTS / SKZ / TXT / ENHYPEN" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="27" label="27">
+        <attvalues>
+          <attvalue for="0" value="TWICE ve BLACKPINK" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="28" label="28">
+        <attvalues>
+          <attvalue for="0" value="Genel K-pop" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="29" label="29">
+        <attvalues>
+          <attvalue for="0" value="Stray Kids (STAY)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="30" label="30">
+        <attvalues>
+          <attvalue for="0" value="NewJeans / HYBE" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="13" />
+        </attvalues>
+      </node>
+      <node id="31" label="31">
+        <attvalues>
+          <attvalue for="0" value="TWICE (ONCE)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="32" label="32">
+        <attvalues>
+          <attvalue for="0" value="Stray Kids" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </node>
+      <node id="33" label="33">
+        <attvalues>
+          <attvalue for="0" value="BLACKPINK (Jennie)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="34" label="34">
+        <attvalues>
+          <attvalue for="0" value="TWICE (ONCE)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="35" label="35">
+        <attvalues>
+          <attvalue for="0" value="BLACKPINK" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="36" label="36">
+        <attvalues>
+          <attvalue for="0" value="TWICE ve BLACKPINK" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="37" label="37">
+        <attvalues>
+          <attvalue for="0" value="ENHYPEN ve Stray Kids" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="38" label="38">
+        <attvalues>
+          <attvalue for="0" value="Genel K-pop" />
+          <attvalue for="1" value="genel" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="39" label="39">
+        <attvalues>
+          <attvalue for="0" value="TWICE ve BLACKPINK" />
+          <attvalue for="1" value="fandomlar arası" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="40" label="40">
+        <attvalues>
+          <attvalue for="0" value="BTS (ARMY)" />
+          <attvalue for="1" value="fandom" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="9.0" label="9.0" />
+      <node id="17.0" label="17.0" />
+      <node id="1.0" label="1.0" />
+      <node id="15.0" label="15.0" />
+      <node id="18.0" label="18.0" />
+      <node id="16.0" label="16.0" />
+      <node id="0.0" label="0.0" />
+      <node id="5.0" label="5.0" />
+      <node id="8.0" label="8.0" />
+      <node id="2.0" label="2.0" />
+      <node id="11.0" label="11.0" />
+      <node id="7.0" label="7.0" />
+      <node id="3.0" label="3.0" />
+      <node id="19.0" label="19.0" />
+      <node id="25.0" label="25.0" />
+      <node id="20.0" label="20.0" />
+      <node id="14.0" label="14.0" />
+      <node id="40.0" label="40.0" />
+      <node id="22.0" label="22.0" />
+      <node id="28.0" label="28.0" />
+      <node id="37.0" label="37.0" />
+      <node id="6.0" label="6.0" />
+      <node id="29.0" label="29.0" />
+      <node id="24.0" label="24.0" />
+      <node id="26.0" label="26.0" />
+      <node id="36.0" label="36.0" />
+      <node id="31.0" label="31.0" />
+      <node id="30.0" label="30.0" />
+      <node id="38.0" label="38.0" />
+      <node id="10.0" label="10.0" />
+      <node id="12.0" label="12.0" />
+      <node id="4.0" label="4.0" />
+      <node id="33.0" label="33.0" />
+      <node id="21.0" label="21.0" />
+    </nodes>
+    <edges>
+      <edge source="9.0" target="17.0" id="0" weight="29">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="27" />
+          <attvalue for="5" value="0.9310344827586207" />
+          <attvalue for="6" value="0.7803541984972431" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="çatışma" />
+        </attvalues>
+      </edge>
+      <edge source="9.0" target="18.0" id="1" weight="7">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.8571428571428571" />
+          <attvalue for="6" value="0.4868721707256811" />
+          <attvalue for="7" value="5.551115123125783e-17" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="9.0" target="30.0" id="2" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="17.0" target="9.0" id="3" weight="8">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="8" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.6755924351161198" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="çatışma" />
+        </attvalues>
+      </edge>
+      <edge source="17.0" target="30.0" id="4" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.09453120573423074" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="17.0" target="18.0" id="5" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="15.0" id="6" weight="10">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.236593090512564" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="8.0" id="7" weight="4">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.5101091635454027" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="5.0" id="8" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="38.0" id="9" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="25.0" id="10" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="2.0" id="11" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="10.0" id="12" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="12.0" id="13" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="1.0" target="22.0" id="14" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="15.0" target="25.0" id="15" weight="5">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.8" />
+          <attvalue for="6" value="0.37553462976252533" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="15.0" target="5.0" id="16" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.09453120573423074" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="15.0" target="11.0" id="17" weight="1">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.20654931437723745" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="15.0" target="22.0" id="18" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="18.0" target="17.0" id="19" weight="4">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.15003898915214947" />
+          <attvalue for="7" value="0.04558726080970055" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="18.0" target="9.0" id="20" weight="3">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.6666666666666666" />
+          <attvalue for="6" value="0.2076596008020477" />
+          <attvalue for="7" value="5.551115123125783e-17" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="16.0" target="0.0" id="21" weight="7">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="0.7142857142857143" />
+          <attvalue for="6" value="0.35893445183261935" />
+          <attvalue for="7" value="0.02567962434474355" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="0.0" target="16.0" id="22" weight="7">
+        <attvalues>
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.5714285714285714" />
+          <attvalue for="6" value="0.2504583645276572" />
+          <attvalue for="7" value="0.15821985525146975" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="0.0" target="20.0" id="23" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="5.0" target="8.0" id="24" weight="7">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="0.8571428571428571" />
+          <attvalue for="6" value="0.4868721707256811" />
+          <attvalue for="7" value="5.551115123125783e-17" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="5.0" target="11.0" id="25" weight="4">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.15003898915214947" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="5.0" target="2.0" id="26" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.09453120573423074" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="5.0" target="19.0" id="27" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="5.0" target="22.0" id="28" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="5.0" target="1.0" id="29" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="5.0" target="25.0" id="30" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="8.0" target="11.0" id="31" weight="5">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.6" />
+          <attvalue for="6" value="0.2307242812760128" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="8.0" target="1.0" id="32" weight="4">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.75" />
+          <attvalue for="6" value="0.30064184258240184" />
+          <attvalue for="7" value="0.04558726080970055" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="8.0" target="5.0" id="33" weight="1">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.20654931437723745" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="8.0" target="28.0" id="34" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="8.0" target="2.0" id="35" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="2.0" target="11.0" id="36" weight="6">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="6" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.6096657120978346" />
+          <attvalue for="7" value="2.7755575615628914e-17" />
+          <attvalue for="8" value="çatışma" />
+        </attvalues>
+      </edge>
+      <edge source="2.0" target="1.0" id="37" weight="5">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.6" />
+          <attvalue for="6" value="0.2307242812760128" />
+          <attvalue for="7" value="0.03622410863243014" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="2.0" target="5.0" id="38" weight="4">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.25" />
+          <attvalue for="6" value="0.04558726080970055" />
+          <attvalue for="7" value="0.04558726080970055" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="2.0" target="28.0" id="39" weight="3">
+        <attvalues>
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.3333333333333333" />
+          <attvalue for="6" value="0.06149194472039621" />
+          <attvalue for="7" value="0.2076596008020477" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="2.0" target="8.0" id="40" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="2.0" target="40.0" id="41" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="2.0" target="19.0" id="42" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="11.0" target="2.0" id="43" weight="5">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.8" />
+          <attvalue for="6" value="0.37553462976252533" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="11.0" target="8.0" id="44" weight="4">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.5101091635454027" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="11.0" target="5.0" id="45" weight="3">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.3333333333333333" />
+          <attvalue for="6" value="0.06149194472039621" />
+          <attvalue for="7" value="0.06149194472039621" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="11.0" target="22.0" id="46" weight="3">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.3333333333333333" />
+          <attvalue for="6" value="0.06149194472039621" />
+          <attvalue for="7" value="5.551115123125783e-17" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="11.0" target="28.0" id="47" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="7.0" target="3.0" id="48" weight="6">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="0.6666666666666666" />
+          <attvalue for="6" value="0.299993315138392" />
+          <attvalue for="7" value="0.030053369748306635" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="7.0" target="20.0" id="49" weight="4">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.15003898915214947" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="7.0" target="37.0" id="50" weight="2">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.09453120573423074" />
+          <attvalue for="7" value="0.09453120573423074" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="3.0" target="8.0" id="51" weight="2">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0.5" />
+          <attvalue for="6" value="0.09453120573423074" />
+          <attvalue for="7" value="0.09453120573423074" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="3.0" target="7.0" id="52" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="3.0" target="0.0" id="53" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="19.0" target="11.0" id="54" weight="5">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="5" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.5655175352168251" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="çatışma" />
+        </attvalues>
+      </edge>
+      <edge source="19.0" target="1.0" id="55" weight="4">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="4" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.5101091635454027" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="19.0" target="25.0" id="56" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="19.0" target="2.0" id="57" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="25.0" target="15.0" id="58" weight="4">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.75" />
+          <attvalue for="6" value="0.30064184258240184" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="20.0" target="3.0" id="59" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="20.0" target="26.0" id="60" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="14.0" target="40.0" id="61" weight="4">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="0.75" />
+          <attvalue for="6" value="0.30064184258240184" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="14.0" target="2.0" id="62" weight="3">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="3" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.4385029682449546" />
+          <attvalue for="7" value="5.551115123125783e-17" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="40.0" target="2.0" id="63" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="22.0" target="1.0" id="64" weight="3">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.6666666666666666" />
+          <attvalue for="6" value="0.2076596008020477" />
+          <attvalue for="7" value="5.551115123125783e-17" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="22.0" target="11.0" id="65" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="22.0" target="2.0" id="66" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="28.0" target="11.0" id="67" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="28.0" target="25.0" id="68" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="28.0" target="8.0" id="69" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="28.0" target="5.0" id="70" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="37.0" target="7.0" id="71" weight="3">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0.6666666666666666" />
+          <attvalue for="6" value="0.2076596008020477" />
+          <attvalue for="7" value="5.551115123125783e-17" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="6.0" target="1.0" id="72" weight="2">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.09453120573423074" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="6.0" target="8.0" id="73" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="29.0" target="24.0" id="74" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="26.0" target="0.0" id="75" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.34238022750665303" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="36.0" target="31.0" id="76" weight="2">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="30.0" target="17.0" id="77" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="10.0" target="12.0" id="78" weight="1">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.20654931437723745" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="12.0" target="10.0" id="79" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="4.0" target="8.0" id="80" weight="1">
+        <attvalues>
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="0.0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.20654931437723745" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="33.0" target="0.0" id="81" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="33.0" target="20.0" id="82" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+      <edge source="21.0" target="18.0" id="83" weight="1">
+        <attvalues>
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1.0" />
+          <attvalue for="6" value="0.20654931437723745" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="belirsiz" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

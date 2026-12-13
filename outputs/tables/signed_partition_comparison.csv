@@ -1,0 +1,4 @@
+﻿partition,communities,communities_ge10,users_in_ge10,pos_weight_inside,neg_weight_between,frustration
+"Louvain, tüm etkileşim (işaretsiz, W)",527,55,3330,0.9672044452086089,0.03618635730084299,0.7388587490620304
+"Louvain, Gpos (bu bölüm, γ = 1)",3012,41,942,0.9939172781074637,0.7515844944098212,0.18986245888837014
+İşaretli (Leiden + pozitif bağlılık),3331,26,515,0.7938366112926757,0.9771648384560135,0.06713138132516135

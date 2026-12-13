@@ -1,0 +1,19 @@
+# Veri: yorum metinleri iceriyor, depoya girmez (ekip ici paylasimla dagitilir)
+data/
+*.zip
+user_mapping.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# main.py deneme ciktilari
+outputs_*/
+
+# Sistem
+.DS_Store
+Thumbs.db
+desktop.ini
