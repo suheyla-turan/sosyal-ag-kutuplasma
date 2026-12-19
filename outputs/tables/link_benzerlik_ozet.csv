@@ -1,0 +1,10 @@
+﻿ölçü,değer
+tüm kullanıcı çiftleri,15598905.0
+en az 1 ortak komşulu çift,51862.0
+en az 2 ortak komşulu çift,1212.0
+ortak komşulu çiftlerde Jaccard = 1 payı,0.3845590220199761
+3+ komşulu kullanıcı,938.0
+"3+ komşulu, ortak komşulu çift",5026.0
+bunlarda medyan Jaccard,0.1
+bunlarda medyan kosinüs,0.14285714285714285
+"Spearman (Jaccard, kosinüs)",0.6198076338717937

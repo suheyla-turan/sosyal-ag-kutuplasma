@@ -1,0 +1,13 @@
+﻿ölçü,değer
+Spearman PageRank - authority,0.5733023048078212
+Spearman PageRank - hub,-0.47148638782960006
+ilk 20 ortak: PageRank ve authority,1.0
+ilk 20 ortak: PageRank ve hub,0.0
+ilk 20 ortak: hub ve authority,1.0
+en yüksek authority değerinin payı,0.5420055981824432
+en yüksek PageRank değerinin payı,0.015558227604304331
+SimRank yineleme sayısı,25.0
+"SimRank > 0,001 olan çift payı",0.17674977294700145
+ortak komşulu çift payı,0.008625208898108838
+Spearman SimRank - Jaccard (3+ komşulu),0.7756339992103609
+Spearman SimRank - kosinüs (3+ komşulu),0.5455483630815791
