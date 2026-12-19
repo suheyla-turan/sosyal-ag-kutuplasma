@@ -10,11 +10,11 @@ pip install -r requirements.txt
 python main.py
 ```
 
-`main.py` bütün tabloları `outputs/tables`, GEXF dosyalarını `outputs/graphs` altına yeniden üretir (yaklaşık 45 saniye). Seçenekler:
+`main.py` bütün tabloları `outputs/tables`, GEXF dosyalarını `outputs/graphs` altına yeniden üretir. Tam çalıştırma yaklaşık 9 dakika sürer; bunun yaklaşık 7 dakikası `topoloji` aşamasının bootstrap ve rastgele ağ örnekleridir. Seçenekler:
 
 ```
 python main.py --steps topluluk toplulukarasi    # yalnızca bazı aşamalar
-python main.py --out outputs_deneme --quick      # hızlı deneme, ayrı klasöre
+python main.py --out outputs_deneme --quick      # hızlı deneme, ayrı klasöre (topoloji: 50 bootstrap, 5 rastgele örnek)
 python main.py --betweenness-k 500               # büyük veride betweenness'i örnekle
 ```
 
@@ -27,8 +27,12 @@ python main.py --betweenness-k 500               # büyük veride betweenness'i 
 | `disa_aktarim` | Ağ inşası / görsel | `src/graph_export.py` | aynı |
 | `topluluk` | 5. üye | `src/community_analysis.py`, `src/fandom_labels.py` | `Louvain_TFIDF_Fandom_Analizi.ipynb` |
 | `toplulukarasi` | 6. üye | `src/intercommunity.py` | `Topluluklar_Arasi_Etkilesim_ve_Entegrasyon.ipynb` |
+| `ortusme` | Ek bölüm (örtüşen topluluklar) | `src/overlap_analysis.py` | `Ortusen_Topluluklar_Analizi.ipynb` |
+| `topoloji` | Ek bölüm (derece dağılımı / güç kanunu, küçük dünya, k-core, gerçek dünya ağı) | `src/advanced_network_analysis.py` | `Ag_Topolojisi_ve_Gercek_Dunya_Analizi.ipynb` |
 
-Her aşamanın devir notu (`*_Devir_Notu.md`) sonuçları, sınırlılıkları ve rapor için hazır cümleleri içerir.
+Her aşamanın devir notu (`*_Devir_Notu.md`) sonuçları, sınırlılıkları ve rapor için hazır cümleleri içerir. Topoloji bölümünün sunum içeriği: `Sunum_Topoloji_Slaytlari.md`.
+
+**Testler:** `python -m pytest tests -q`. Birim testleri ve üretilmiş `topology_*` tablolarının ağ metrikleriyle tutarlılık kontrollerini içerir.
 
 **Tekrarlanabilirlik:** `main.py` kendini `PYTHONHASHSEED=0` ile başlatır; Louvain ve Leiden sabit seed (42) kullanır. Not defterlerini aynı sonuçla çalıştırmak için:
 `PYTHONHASHSEED=0 jupyter nbconvert --to notebook --execute --inplace <not_defteri>.ipynb`
@@ -44,6 +48,7 @@ outputs/figures/        grafikler (not defterleri üretir)
 outputs/graphs/         Gephi GEXF dosyaları
 *.ipynb                 her üyenin analiz not defteri
 *_Devir_Notu.md         her bölümün devir notu
+tests/                  pytest testleri
 ```
 
 ## Git çalışma düzeni ve sürüm birleştirme

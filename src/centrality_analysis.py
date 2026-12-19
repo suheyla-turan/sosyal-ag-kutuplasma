@@ -1,5 +1,7 @@
 """Merkeziyet olcutleri: in-degree, out-degree, betweenness, closeness,
 PageRank, eigenvector (yonsuz izdusum) + HITS hub/authority.
+Gdir'de agirliga bagli olcutler iki agirlikla da verilir: sutun adi ekisiz ise
+|duygu skoru| toplami (W_abs), "_sayi" ekli ise yanit sayisi (W) agirliklidir.
 Eigenvector ve HITS, ag cok sayida kopuk parcadan olustugu icin yalnizca
 en buyuk zayif bagli bilesende hesaplanir (diger dugumler NaN)."""
 import numpy as np
@@ -23,6 +25,14 @@ def _undirected_sum(G):
         w = d["weight"] + (U[u][v]["weight"] if U.has_edge(u, v) else 0)
         U.add_edge(u, v, weight=w)
     return U
+
+
+def _with_weight(G, attr):
+    """Ayni ag, 'weight' olarak kenarin baska bir ozniteligi secilmis hali (kopya)."""
+    H = G.copy()
+    for _, _, d in H.edges(data=True):
+        d["weight"] = d[attr]
+    return H
 
 
 def _largest_wcc(G):
@@ -71,6 +81,11 @@ def compute_centralities(G, k_sample=None):
     return df.reset_index()
 
 
+# Agirliga bagli sutunlar (in_degree / out_degree agirliksizdir, iki agirlikta aynidir)
+WEIGHTED_COLS = ["betweenness", "closeness", "pagerank", "eigenvector_lwcc",
+                 "hits_hub_lwcc", "hits_authority_lwcc", "in_strength", "out_strength"]
+
+
 def run(graphs, out_dir, k_sample=None):
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
@@ -78,6 +93,11 @@ def run(graphs, out_dir, k_sample=None):
     for name, G in graphs.items():
         print(name, G.number_of_nodes(), "dugum")
         r = compute_centralities(G, k_sample)
+        if name == "Gdir":
+            # Ayni ag, yanit sayisi agirligiyla: agirliga bagli sutunlar "_sayi" ekiyle yan yana
+            alt = compute_centralities(_with_weight(G, "W"), k_sample).set_index("user_id")
+            for c in WEIGHTED_COLS:
+                r[f"{c}_sayi"] = r.user_id.map(alt[c])
         r.insert(0, "graph", name)
         parts.append(r)
     res = pd.concat(parts, ignore_index=True)

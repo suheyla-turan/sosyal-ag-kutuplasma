@@ -407,6 +407,10 @@ function highlightFilter(filter) {
                       });
                   
 
+                  // Duzeltme: konumlar sabit (fizik kapali) oldugu icin yukleme cubugu hic ilerlemiyordu;
+                  // perdeyi gizle ve gorunumu tum aga sigdir.
+                  document.getElementById('loadingBar').style.display = 'none';
+                  network.fit();
                   return network;
 
               }

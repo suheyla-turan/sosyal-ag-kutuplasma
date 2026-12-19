@@ -1,0 +1,63 @@
+﻿A,B,ortak_kullanici,A_fandom,B_fandom,ayni_fandom_etiketi,A→B n,A→B ilişki,B→A n,B→A ilişki
+9,17,19,NewJeans / HYBE,NewJeans / HYBE,True,29,çatışma,8,çatışma
+0,16,7,BTS / EXO,EXO / BLACKPINK (Rosé),False,7,belirsiz,7,belirsiz
+1,8,6,BTS (ARMY),Genel K-pop,False,4,belirsiz,4,belirsiz
+5,15,5,Genel K-pop,Genel K-pop,True,0,yanıt yok,2,belirsiz
+0,26,4,BTS / EXO,BTS / SKZ / TXT / ENHYPEN,False,0,yanıt yok,2,belirsiz
+8,11,4,Genel K-pop,Genel K-pop,True,5,belirsiz,4,belirsiz
+9,18,4,NewJeans / HYBE,KATSEYE,False,7,belirsiz,3,belirsiz
+15,25,4,Genel K-pop,BTS (ARMY),False,5,belirsiz,4,belirsiz
+1,25,3,BTS (ARMY),BTS (ARMY),True,2,belirsiz,0,yanıt yok
+1,2,3,BTS (ARMY),Genel K-pop,False,1,belirsiz,5,belirsiz
+1,22,3,BTS (ARMY),BTS,False,1,belirsiz,3,belirsiz
+2,11,3,Genel K-pop,Genel K-pop,True,6,çatışma,5,belirsiz
+2,40,3,Genel K-pop,BTS (ARMY),False,1,belirsiz,1,belirsiz
+5,8,3,Genel K-pop,Genel K-pop,True,7,belirsiz,1,belirsiz
+9,21,3,NewJeans / HYBE,LE SSERAFIM / HYBE,False,0,yanıt yok,0,yanıt yok
+14,40,3,BLACKPINK (Jennie),BTS (ARMY),False,4,belirsiz,0,yanıt yok
+18,21,3,KATSEYE,LE SSERAFIM / HYBE,False,0,yanıt yok,1,belirsiz
+0,3,2,BTS / EXO,BTS (ARMY),False,0,yanıt yok,1,belirsiz
+0,33,2,BTS / EXO,BLACKPINK (Jennie),False,0,yanıt yok,1,belirsiz
+1,38,2,BTS (ARMY),Genel K-pop,False,2,belirsiz,0,yanıt yok
+1,15,2,BTS (ARMY),Genel K-pop,False,10,belirsiz,0,yanıt yok
+2,28,2,Genel K-pop,Genel K-pop,True,3,belirsiz,0,yanıt yok
+2,19,2,Genel K-pop,BTS (ARMY),False,1,belirsiz,1,belirsiz
+2,8,2,Genel K-pop,Genel K-pop,True,2,belirsiz,1,belirsiz
+2,5,2,Genel K-pop,Genel K-pop,True,4,belirsiz,2,belirsiz
+3,7,2,BTS (ARMY),BTS ve BLACKPINK,False,2,belirsiz,6,belirsiz
+3,26,2,BTS (ARMY),BTS / SKZ / TXT / ENHYPEN,False,0,yanıt yok,0,yanıt yok
+3,20,2,BTS (ARMY),BLACKPINK (BLINK),False,0,yanıt yok,1,belirsiz
+5,28,2,Genel K-pop,Genel K-pop,True,0,yanıt yok,1,belirsiz
+5,11,2,Genel K-pop,Genel K-pop,True,4,belirsiz,3,belirsiz
+10,12,2,Lizkook / BangtanPink,BangtanPink / Taekook,False,1,belirsiz,1,belirsiz
+11,28,2,Genel K-pop,Genel K-pop,True,2,belirsiz,1,belirsiz
+11,25,2,Genel K-pop,BTS (ARMY),False,0,yanıt yok,0,yanıt yok
+17,18,2,NewJeans / HYBE,KATSEYE,False,1,belirsiz,4,belirsiz
+20,33,2,BLACKPINK (BLINK),BLACKPINK (Jennie),False,0,yanıt yok,1,belirsiz
+0,4,1,BTS / EXO,Stray Kids (STAY),False,0,yanıt yok,0,yanıt yok
+1,5,1,BTS (ARMY),Genel K-pop,False,2,belirsiz,1,belirsiz
+1,6,1,BTS (ARMY),BTS ve BLACKPINK,False,0,yanıt yok,2,belirsiz
+2,22,1,Genel K-pop,BTS,False,0,yanıt yok,1,belirsiz
+3,8,1,BTS (ARMY),Genel K-pop,False,2,belirsiz,0,yanıt yok
+3,37,1,BTS (ARMY),ENHYPEN ve Stray Kids,False,0,yanıt yok,0,yanıt yok
+3,33,1,BTS (ARMY),BLACKPINK (Jennie),False,0,yanıt yok,0,yanıt yok
+4,22,1,Stray Kids (STAY),BTS,False,0,yanıt yok,0,yanıt yok
+4,8,1,Stray Kids (STAY),Genel K-pop,False,1,belirsiz,0,yanıt yok
+5,25,1,Genel K-pop,BTS (ARMY),False,1,belirsiz,0,yanıt yok
+5,22,1,Genel K-pop,BTS,False,2,belirsiz,0,yanıt yok
+6,12,1,BTS ve BLACKPINK,BangtanPink / Taekook,False,0,yanıt yok,0,yanıt yok
+7,33,1,BTS ve BLACKPINK,BLACKPINK (Jennie),False,0,yanıt yok,0,yanıt yok
+8,28,1,Genel K-pop,Genel K-pop,True,1,belirsiz,1,belirsiz
+8,22,1,Genel K-pop,BTS,False,0,yanıt yok,0,yanıt yok
+8,38,1,Genel K-pop,Genel K-pop,True,0,yanıt yok,0,yanıt yok
+11,19,1,Genel K-pop,BTS (ARMY),False,0,yanıt yok,5,çatışma
+11,15,1,Genel K-pop,Genel K-pop,True,0,yanıt yok,1,belirsiz
+11,22,1,Genel K-pop,BTS,False,3,belirsiz,2,belirsiz
+13,39,1,BLACKPINK (Lisa) ve TWICE,TWICE ve BLACKPINK,False,0,yanıt yok,0,yanıt yok
+17,30,1,NewJeans / HYBE,NewJeans / HYBE,True,2,belirsiz,1,belirsiz
+17,21,1,NewJeans / HYBE,LE SSERAFIM / HYBE,False,0,yanıt yok,0,yanıt yok
+19,38,1,BTS (ARMY),Genel K-pop,False,0,yanıt yok,0,yanıt yok
+21,30,1,LE SSERAFIM / HYBE,NewJeans / HYBE,False,0,yanıt yok,0,yanıt yok
+24,29,1,Stray Kids (Felix),Stray Kids (STAY),False,0,yanıt yok,2,belirsiz
+25,38,1,BTS (ARMY),Genel K-pop,False,0,yanıt yok,0,yanıt yok
+31,36,1,TWICE (ONCE),TWICE ve BLACKPINK,False,0,yanıt yok,2,belirsiz

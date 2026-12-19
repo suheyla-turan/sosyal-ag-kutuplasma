@@ -1,5 +1,5 @@
 """Sosyal ag insasi: dugum/kenar, self-loop ayrimi, duygu katmanli agirlik
-(W, W+, W-), Gdir / Gpos / Gneg ve ag topolojisi metrikleri."""
+(W yanit sayisi; W_abs, W+, W- duygu skoru mutlak degeri), Gdir / Gpos / Gneg ve ag topolojisi metrikleri."""
 import numpy as np
 import pandas as pd
 import networkx as nx
@@ -47,9 +47,11 @@ def build_edge_list(rep, c=COLS):
     rep["n_neu"] = (rep["sign"] == 0).astype(int)
     rep["pos_s"] = rep["score"].abs().where(rep["sign"] == 1, 0.0)   # W+ katkisi
     rep["neg_s"] = rep["score"].abs().where(rep["sign"] == -1, 0.0)  # W- katkisi
+    rep["abs_s"] = rep["score"].abs()                                 # W_abs katkisi (notr dahil)
 
     edges = (rep.groupby(["Source", "Target", "is_self_loop"], as_index=False)
-             .agg(W=("sign", "size"),                # genel agirlik = yanit sayisi
+             .agg(W=("sign", "size"),                # yanit sayisi (etkilesim hacmi)
+                  W_abs=("abs_s", "sum"),            # Gdir agirligi: tum yanitlarin |skor| toplami
                   n_pos=("n_pos", "sum"), n_neg=("n_neg", "sum"), n_neu=("n_neu", "sum"),
                   W_pos=("pos_s", "sum"),            # pozitif duygu yogunlugu
                   W_neg=("neg_s", "sum"),            # negatif duygu yogunlugu
@@ -71,11 +73,31 @@ def _graph(e, wcol):
 
 
 def build_graphs(edges):
-    """Self-loop'lar cikarilir. Gdir: W, Gpos: W+, Gneg: W-."""
+    """Self-loop'lar cikarilir. Agirlik her agda duygu skorunun mutlak degeri:
+    Gdir: tum yanitlarin |skor| toplami (W_abs), Gpos: W+, Gneg: W-.
+    Yanit sayisi (W) her kenarda ayri bir oznitelik olarak durur."""
     e = edges[~edges["is_self_loop"]]
-    return {"Gdir": _graph(e, "W"),
+    return {"Gdir": _graph(e, "W_abs"),
             "Gpos": _graph(e[e["W_pos"] > 0], "W_pos"),
             "Gneg": _graph(e[e["W_neg"] > 0], "W_neg")}
+
+
+# Gdir'in iki agirligi: algoritmalar hangisini kullanacagini bu adlarla secer.
+# Ag tektir; her kenar iki agirligi birden tasir (W ve W_abs).
+GDIR_WEIGHTS = {"skor": "W_abs",   # varsayilan: tum yanitlarin |duygu skoru| toplami
+                "sayi": "W"}       # yanit sayisi
+# Agirliga bagli olan ag metrikleri (Gdir icin iki kez, "_sayi" ekiyle de raporlanir)
+WEIGHTED_STATS = ["louvain_communities", "modularity", "largest_wcc_louvain_communities",
+                  "largest_wcc_modularity", "total_weight"]
+
+
+def with_weight(G, attr):
+    """Ayni ag, 'weight' olarak kenarin baska bir ozniteligi secilmis hali (kopya).
+    Ornek: with_weight(graphs["Gdir"], "W") -> yanit sayisi agirlikli Gdir."""
+    H = G.copy()
+    for _, _, d in H.edges(data=True):
+        d["weight"] = d[attr]
+    return H
 
 
 def _undirected_sum(G):
@@ -123,6 +145,9 @@ def graph_stats(G):
 
 def network_stats(edges, graphs):
     st = pd.DataFrame({k: pd.Series(graph_stats(G)) for k, G in graphs.items()})
+    # Gdir'in agirliga bagli metrikleri yanit sayisi agirligiyla da (satir adi: <metrik>_sayi)
+    alt = graph_stats(with_weight(graphs["Gdir"], GDIR_WEIGHTS["sayi"]))
+    st = pd.concat([st, pd.DataFrame({"Gdir": {f"{k}_sayi": alt[k] for k in WEIGHTED_STATS}})])
     ns = edges[~edges.is_self_loop]
     tot = ns.W.sum()
     extra = pd.DataFrame({"Gdir": {

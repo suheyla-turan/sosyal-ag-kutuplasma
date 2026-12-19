@@ -1,0 +1,25 @@
+﻿check,value,note
+satir,13387,
+benzersiz yorum anahtari,13387,tekrar eden kayit yok
+anahtar bicimi yt_comment:<video>:<yorum>,0.9369537611115261,YouTube video kimligi 11 karakter
+anahtar bicimi local_reply:<hash> (YouTube kimligi YOK),844,"yalniz yanitlar; 8 video; ust yorumlari YouTube kimlikli; bu videolarda tum yanitlar yerel anahtarli: farkli bir toplama yolu, kaynagi dosyadan dogrulanamaz"
+yorum kimligi YouTube bicimi (Ug...),0.9369537611115261,YouTube Data API yorum kimlikleriyle uyumlu bicim
+YouTube anahtarli yanitlarda <ust>.<yanit> bicimi,1.0,YouTube yanit kimligi <ust>.<yanit> bicimindedir
+video sayisi,56,
+en buyuk videonun satir payi,0.33853738701725555,ornek tek videoya yogunlasmis
+ilk 5 videonun satir payi,0.5435123627399716,
+tarih araligi (ilk),2017-10-11,
+tarih araligi (son),2026-11-30,
+kullanici kimligi anonim u_<20 hex>,1.0,gercek kanal kimligi yok; eslestirme dosyasi projede yok
+benzersiz kullanici,5677,
+kullanici basina yorum (medyan),1.0,
+en aktif kullanicinin yorum sayisi,110,
+ana yorumlar: K-pop anahtar kelimesi eslesmis,1.0,ornekleme: anahtar kelimeyle secilen ana yorumlar + altindaki yanitlar
+yanitlarin ust yorumu veride,1.0,
+ust yorum basina yanit (medyan),2.0,
+ust yorum basina yanit (en fazla),196,5'ten fazla yanit: yanitlar tam cekilmis (commentThreads 5 ile sinirli degil)
+hedef = ust yorumun sahibi,0.9750585269223843,geri kalanlar zincirde onceki yanitlayan
+20+ karakterlik tekrar eden metin (ayni kullanici),50,olasi kopyala-yapistir / spam; az sayida
+20+ karakterlik tekrar eden metin (tum),53,
+baglanti (URL) iceren yorum,0,spam isareti yok
+duygu modeli guveni (medyan),0.7459574937820435,"etiketler model ciktisi, elle degil"

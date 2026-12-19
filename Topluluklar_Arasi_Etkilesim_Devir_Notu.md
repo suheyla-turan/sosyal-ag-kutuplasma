@@ -89,11 +89,9 @@ Bütün yanıtlar negatifken bile "çatışma" denebilmesi için **en az 5 yanı
 - 5. üyenin etiketleri `src/fandom_labels.py` dosyasına taşındı. Not defteri ve `main.py` aynı dosyayı okuyor.
 - **Tekrarlanabilirlik düzeltmesi:** Python her çalıştırmada metin hash sırasını değiştiriyor ve networkx'in bazı adımları buna bağlı. Bu yüzden Louvain sonuçları küçük ölçüde oynuyordu. `main.py` kendini `PYTHONHASHSEED=0` ile başlatıyor. 5. üyenin en büyük bileşen fonksiyonu da sabit sıralı hale getirildi. Bu düzeltme 5. üyenin en büyük bileşen γ tablosunda üçüncü basamakta küçük değişikliklere yol açtı. Devir notu güncellendi, ana sonuçlar (Q = 0,980, 41 topluluk, etiketler) değişmedi.
 
-**Entegrasyon testi:** Boru hattı boş klasöre baştan çalıştırıldı ve 27 tablo karşılaştırıldı. 25'i birebir aynı. Farklı olan ikisi önceki aşamaların **Colab'da** üretilmiş tabloları:
-- `network_stats.csv`: yalnızca Louvain'e bağlı dört satır farklı. Örneğin Gdir topluluk sayısı Colab'da 537, yerelde ±2 farklı; modülerlik üçüncü basamakta farklı.
-- `nodes.csv`: yalnızca `louvain_gdir` numaraları farklı (bölümleme benzerliği NMI = 0,978).
+**Entegrasyon testi:** Boru hattı boş klasöre baştan çalıştırıldı ve `outputs/tables` altındaki 38 tablonun hepsi birebir aynı çıktı.
 
-**Öneri:** Raporun son sürümünden önce bütün çıktılar `python main.py` ile tek ortamda yeniden üretilsin. Ağ inşası devir notundaki Louvain sayıları (537 / 463 / 508 topluluk) o zaman kontrol edilmeli.
+İlk testte `network_stats.csv` ve `nodes.csv` farklıydı, çünkü önceki aşamalar bunları Colab'da üretmişti. Gdir'in ağırlığı |skor| olarak değiştirildiğinde bütün çıktılar `python main.py` ile tek ortamda yeniden üretildi; bu fark da kapandı. Ağ inşası devir notundaki Louvain sayıları buna göre güncellendi (Gdir 571 topluluk).
 
 ---
 

@@ -1,0 +1,40 @@
+﻿graph,property,value,random_reference,verdict
+Gdir,1 seyreklik,"yogunluk 1.94e-04, <k_giris>=<k_cikis>=1.08",-,seyrek (gercek sosyal aglarin cogu gibi)
+Gdir,2 derece dagilimi,"toplam: xmin=1, alfa=2.28, bootstrap p=0.74, LR(log-normal) R=-3.00 p=0.003",ustel: LR p=3.3e-27 (ustel reddedildi),"agir kuyruklu; makul ama alternatif daha iyi: log-normal daha iyi, kesik guc kanunu daha iyi"
+Gdir,3 heterojenlik,"tum ag kappa=4.7 (Poisson ~1.5), CV=1.93, Gini=0.46; en buyuk bilesen kappa=5.3",ER (en buyuk bilesen) kappa=1.24,yuksek (Poisson'a gore 3-4 kat)
+Gdir,4 hub,en yuksek giris derecesi 103 (ortalama 1.08); giris derecelerinin %28'i kullanicilarin ilk %1'inde,ER en buyuk derece ~7.9,var: cok yanit alan ana yorum sahipleri
+Gdir,5 kumelenme,"ortalama C=0.0102, transitivity=0.0067, ucgen=94","ER 0.0003, konfig 0.0053","ER'den yuksek, derece korunan rastgeleden ayirt edilemez; mutlak deger cok dusuk (sosyal aglarda tipik 0.1-0.5): ag agac benzeri"
+Gdir,6 ortalama yol,L=9.35 (lnN/ln<k>=9.3),"ER 11.87, konfig 5.56","ER'ye gore 0.79x (hub'lar kisaltiyor), derece korunan rastgeleye gore 1.68x (daha uzun: yorum dizileri birbirine az bagli)"
+Gdir,7 cap,28,"ER 26.9, konfig 15.7",derece korunan rastgeleye gore 1.78x
+Gdir,8 bilesenler,501 zayif bilesen; en buyugu %56; en buyuk SCC 71 dugum,-,parcali (video/dizi adalari); yonlu olarak neredeyse hic dongu yok
+Gdir,9 topluluk yapisi,"Louvain Q=0.884 (35 topluluk, en buyuk bilesen)","ER Q=0.824, konfig Q=0.820","Q rastgeleden yalnizca +0.065 fazla: yuksek Q buyuk olcude seyreklik/agac yapisindan geliyor, tek basina guclu topluluk kaniti degil"
+Gdir,10 homofili / assortativity,derece r=-0.254; fandom r=0.69 (video korunan rastgele 0.50),konfig derece r=-0.107,"derece: disassortatif, rastgeleden de guclu (hub-yaprak, yanit yildizlari); fandom: homofilik, ama bir kismi ayni videoda bulunmaktan"
+Gdir,11 yonlu yapi,karsiliklilik=0.034; yonlu yolla erisilebilir sirali cift %0.131,yonlu konfig karsiliklilik 0.0001,karsilikli yanit rastgeleden cok fazla ama mutlak olarak az
+Gdir,12 pozitif / negatif,"tum yanitlar: %22.4 poz, %55.2 neg, %22.4 notr; Gpos 1670 / Gneg 3603 kenar",-,negatif baskin (duygu modeli etiketi)
+Gdir,ek: k-core,"en buyuk k: tum ag 4, en buyuk bilesen 4; 2-core payi (en buyuk bilesen) %25","ER 2.0, konfig 4.0",en buyuk k derece dagilimiyla aciklaniyor (konfig ile ayni ya da dusuk)
+Gpos,1 seyreklik,"yogunluk 3.90e-04, <k_giris>=<k_cikis>=0.81",-,seyrek (gercek sosyal aglarin cogu gibi)
+Gpos,2 derece dagilimi,"toplam: xmin=1, alfa=2.64, bootstrap p=0.98, LR(log-normal) R=-0.85 p=0.398",ustel: LR p=5e-10 (ustel reddedildi),agir kuyruklu; guc kanunu reddedilmedi; log-normalden ayirt edilemiyor (zayif kanit)
+Gpos,3 heterojenlik,"tum ag kappa=2.9 (Poisson ~1.6), CV=1.37, Gini=0.34; en buyuk bilesen kappa=4.0",ER (en buyuk bilesen) kappa=1.25,yuksek (Poisson'a gore 3-4 kat)
+Gpos,4 hub,en yuksek giris derecesi 41 (ortalama 0.81); giris derecelerinin %22'i kullanicilarin ilk %1'inde,ER en buyuk derece ~6.0,var: cok yanit alan ana yorum sahipleri
+Gpos,5 kumelenme,"ortalama C=0.0059, transitivity=0.0041, ucgen=4","ER 0.0005, konfig 0.0011","ER'den yuksek, derece korunan rastgeleden yuksek; mutlak deger cok dusuk (sosyal aglarda tipik 0.1-0.5): ag agac benzeri"
+Gpos,6 ortalama yol,L=9.60 (lnN/ln<k>=8.4),"ER 16.27, konfig 6.03","ER'ye gore 0.59x (hub'lar kisaltiyor), derece korunan rastgeleye gore 1.59x (daha uzun: yorum dizileri birbirine az bagli)"
+Gpos,7 cap,23,"ER 40.5, konfig 15.2",derece korunan rastgeleye gore 1.51x
+Gpos,8 bilesenler,449 zayif bilesen; en buyugu %19; en buyuk SCC 4 dugum,-,parcali (video/dizi adalari); yonlu olarak neredeyse hic dongu yok
+Gpos,9 topluluk yapisi,"Louvain Q=0.887 (20 topluluk, en buyuk bilesen)","ER Q=0.884, konfig Q=0.874","Q rastgeleden yalnizca +0.013 fazla: yuksek Q buyuk olcude seyreklik/agac yapisindan geliyor, tek basina guclu topluluk kaniti degil"
+Gpos,10 homofili / assortativity,derece r=-0.468; fandom r=0.66 (video korunan rastgele 0.49),konfig derece r=-0.342,"derece: disassortatif, rastgeleden de guclu (hub-yaprak, yanit yildizlari); fandom: homofilik, ama bir kismi ayni videoda bulunmaktan"
+Gpos,11 yonlu yapi,karsiliklilik=0.017; yonlu yolla erisilebilir sirali cift %0.050,yonlu konfig karsiliklilik 0.0000,karsilikli yanit rastgeleden cok fazla ama mutlak olarak az
+Gpos,12 pozitif / negatif,"tum yanitlar: %22.4 poz, %55.2 neg, %22.4 notr; Gpos 1670 / Gneg 3603 kenar",-,negatif baskin (duygu modeli etiketi)
+Gpos,ek: k-core,"en buyuk k: tum ag 2, en buyuk bilesen 2; 2-core payi (en buyuk bilesen) %9","ER 2.0, konfig 2.0",en buyuk k derece dagilimiyla aciklaniyor (konfig ile ayni ya da dusuk)
+Gneg,1 seyreklik,"yogunluk 2.72e-04, <k_giris>=<k_cikis>=0.99",-,seyrek (gercek sosyal aglarin cogu gibi)
+Gneg,2 derece dagilimi,"toplam: xmin=1, alfa=2.34, bootstrap p=0.27, LR(log-normal) R=-2.36 p=0.018",ustel: LR p=3.3e-16 (ustel reddedildi),"agir kuyruklu; makul ama alternatif daha iyi: log-normal daha iyi, kesik guc kanunu daha iyi"
+Gneg,3 heterojenlik,"tum ag kappa=3.8 (Poisson ~1.5), CV=1.67, Gini=0.42; en buyuk bilesen kappa=5.4",ER (en buyuk bilesen) kappa=1.25,yuksek (Poisson'a gore 3-4 kat)
+Gneg,4 hub,en yuksek giris derecesi 75 (ortalama 0.99); giris derecelerinin %24'i kullanicilarin ilk %1'inde,ER en buyuk derece ~7.3,var: cok yanit alan ana yorum sahipleri
+Gneg,5 kumelenme,"ortalama C=0.0029, transitivity=0.0016, ucgen=7","ER 0.0007, konfig 0.0066","ER'den yuksek, derece korunan rastgeleden DUSUK; mutlak deger cok dusuk (sosyal aglarda tipik 0.1-0.5): ag agac benzeri"
+Gneg,6 ortalama yol,L=7.08 (lnN/ln<k>=8.7),"ER 11.98, konfig 5.08","ER'ye gore 0.59x (hub'lar kisaltiyor), derece korunan rastgeleye gore 1.39x (daha uzun: yorum dizileri birbirine az bagli)"
+Gneg,7 cap,21,"ER 28.6, konfig 13.8",derece korunan rastgeleye gore 1.52x
+Gneg,8 bilesenler,474 zayif bilesen; en buyugu %29; en buyuk SCC 40 dugum,-,parcali (video/dizi adalari); yonlu olarak neredeyse hic dongu yok
+Gneg,9 topluluk yapisi,"Louvain Q=0.857 (28 topluluk, en buyuk bilesen)","ER Q=0.849, konfig Q=0.837","Q rastgeleden yalnizca +0.020 fazla: yuksek Q buyuk olcude seyreklik/agac yapisindan geliyor, tek basina guclu topluluk kaniti degil"
+Gneg,10 homofili / assortativity,derece r=-0.332; fandom r=0.71 (video korunan rastgele 0.54),konfig derece r=-0.194,"derece: disassortatif, rastgeleden de guclu (hub-yaprak, yanit yildizlari); fandom: homofilik, ama bir kismi ayni videoda bulunmaktan"
+Gneg,11 yonlu yapi,karsiliklilik=0.039; yonlu yolla erisilebilir sirali cift %0.150,yonlu konfig karsiliklilik 0.0001,karsilikli yanit rastgeleden cok fazla ama mutlak olarak az
+Gneg,12 pozitif / negatif,"tum yanitlar: %22.4 poz, %55.2 neg, %22.4 notr; Gpos 1670 / Gneg 3603 kenar",-,negatif baskin (duygu modeli etiketi)
+Gneg,ek: k-core,"en buyuk k: tum ag 3, en buyuk bilesen 2; 2-core payi (en buyuk bilesen) %19","ER 2.0, konfig 3.3",en buyuk k derece dagilimiyla aciklaniyor (konfig ile ayni ya da dusuk)

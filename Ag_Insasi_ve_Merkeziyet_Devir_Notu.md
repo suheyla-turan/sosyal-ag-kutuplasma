@@ -5,6 +5,11 @@
 **Girdi:** `sentiment_results.csv` (duygu analizi ekibinin çıktısı, 13.387 yorum)
 **Bu belge kimin için:** Rapor ve sunumu hazırlayacak arkadaşlar. Kod okumadan çalışabilmeniz için yazıldı.
 
+> **Güncelleme (sonradan eklendi): Gdir'in iki ağırlığı.** Gdir tek bir ağdır, ama her kenarı iki ağırlık birden taşır:
+> - `W_abs` = tüm yanıtların |duygu skoru| toplamı (varsayılan; üç ağda da ağırlık duygu skorunun mutlak değeri olsun diye)
+> - `W` = yanıt sayısı (önceki varsayılan)
+>
+> Ağırlığa bağlı her Gdir sonucu iki ağırlıkla da hesaplanıp yan yana yazılır. **Ekisiz sütun |skor| ağırlıklı, `_sayi` ekli sütun yanıt sayısı ağırlıklıdır.** Hangisine göre yorumlanacaksa o sütun kullanılır (bkz. Bölüm 2, "Gdir'in iki ağırlığı: hangi sütun?"). Derece, yoğunluk, bileşenler, kümeleşme ve karşılıklılık ağırlıktan bağımsızdır, tek değerdir. Gpos ve Gneg değişmedi. Colab not defterindeki kayıtlı çıktılar eski hâliyle (yalnızca yanıt sayısı) üretildi; not defteri yeniden çalıştırılırsa yeni sütunlar da çıkar.
 ---
 
 ## 1. Klasör yapısı (Drive: `SosyalAg_Final`)
@@ -31,16 +36,37 @@ Gizlilik: Kullanıcı kimlikleri anonimdir (`u_...`). `user_mapping.csv` bu klas
 - **Kenar yönü:** `Source` = yanıtı yazan kullanıcı, `Target` = yanıt verilen ana yorumun sahibi. YouTube'da yanıtların ebeveyni her zaman ana yorumdur, bu yüzden hedef ana yorum sahibidir. Yanıta yanıt zinciri YouTube'da düz göründüğü için ağda ayrı bir derinlik yoktur (sınırlılık).
 - **Self-loop:** Kendi yorumuna yanıt yazma. `edges.csv`'de bayrakla tutulur, üç ağdan da çıkarılmıştır. Sayıları aşağıda.
 - **Ağırlıklar:**
-  - `W` = (Source, Target) çiftindeki yanıt sayısı (etkileşim hacmi). Nötr yanıtlar yalnızca `W`'ye girer.
+  - `W` = (Source, Target) çiftindeki yanıt sayısı (etkileşim hacmi). Öznitelik olarak tutulur.
+  - `W_abs` = çiftteki **tüm** yanıtların (pozitif, negatif, nötr) |duygu skoru| toplamı. Nötr yanıtların skoru küçük olduğu için (−0,45 ile 0,48 arası) düşük ağırlık alırlar.
   - `W+` = pozitif yanıtların |duygu skoru| toplamı.
   - `W-` = negatif yanıtların |duygu skoru| toplamı.
 - **Üç ağ:**
-  - **Gdir:** tüm yanıtlar, ağırlık `W`.
+  - **Gdir:** tüm yanıtlar. İki ağırlık birden: `W_abs` (|skor| toplamı, algoritmaların varsayılanı) ve `W` (yanıt sayısı). Ağırlığa bağlı sonuçlar ikisiyle de verilir.
   - **Gpos:** en az bir pozitif yanıtı olan kenarlar, ağırlık `W+`.
   - **Gneg:** en az bir negatif yanıtı olan kenarlar, ağırlık `W-`.
 - **Duygu etiketi:** Duygu analizi ekibinin `predicted_sentiment` (positive / negative / neutral) ve `sentiment_score` sütunları olduğu gibi kullanıldı.
 
 ---
+
+### Gdir'in iki ağırlığı: hangi sütun?
+
+| Ne | |skor| ağırlıklı (`W_abs`) | Yanıt sayısı ağırlıklı (`W`) |
+|---|---|---|
+| Kenar ağırlığı (`edges.csv`) | `W_abs` | `W` |
+| Gephi (`Gdir.gexf`) kenar | `weight` (= `W_abs`) | `W` |
+| Gephi (`Gdir.gexf`) düğüm, Louvain | `louvain` | `louvain_sayi` |
+| `nodes.csv`, Louvain | `louvain_gdir` | `louvain_gdir_sayi` |
+| `network_stats.csv` (Gdir sütunu) | `louvain_communities`, `modularity`, `largest_wcc_…`, `total_weight` | aynı adlar `_sayi` ekiyle |
+| `centrality_results.csv` (Gdir satırları) | `betweenness`, `closeness`, `pagerank`, `eigenvector_lwcc`, `hits_hub_lwcc`, `hits_authority_lwcc`, `in_strength`, `out_strength` | aynı adlar `_sayi` ekiyle |
+
+`in_degree` ve `out_degree` ağırlıksızdır, iki ağırlıkta da aynıdır. Gpos ve Gneg satırlarında `_sayi` sütunları boştur.
+
+**Etkileşimli Gdir sayfası (`outputs/figures/ag_interaktif_Gdir.html`):** İki ağırlık aynı sayfada. Üstteki düğme kenar kalınlığını ve düğüm büyüklüğünü "Duygu skoru (Σ|skor|)" ile "Yanıt sayısı" arasında değiştirir. Her kenarın etiketi **"Yanıt: 5 | Duygu: −0,72"** biçimindedir: yanıt sayısı ve o kenardaki yanıtların ortalama duygu skoru (−1 çok negatif, +1 çok pozitif). Bir düğüme tıklayınca o kullanıcının kenarları ağda etiketlenir, diğerleri soluklaşır ve sağdaki panelde bütün bağlantıları aynı etiketle listelenir. Bütün etiketler iyice yakınlaştırınca görünür. Sayfa `python main.py --steps disa_aktarim` ile üretilir (`src/interactive_network.py`); çizim kütüphanesi internetten yüklenir.
+
+**Nasıl yorumlanır?**
+- **|skor| ağırlığı:** Bağın **duygu yoğunluğunu** ölçer. Güçlü pozitif ya da negatif yanıtlar ağır, nötr yanıtlar hafif sayılır. "Kim en yoğun duygusal etkileşimin merkezinde?" sorusu için.
+- **Yanıt sayısı ağırlığı:** Bağın **etkileşim hacmini** ölçer. Her yanıt eşit sayılır. "Kim en çok konuşulan, en çok yanıtlaşan?" sorusu için.
+- İki ağırlıkla merkeziyet sıralamaları neredeyse aynı çıkıyor (Spearman: PageRank 0,998, eigenvector 0,990, betweenness 0,981, closeness 0,978). Yani sonuçlar ağırlık seçimine duyarlı değil; bu, raporda sağlamlık kontrolü olarak yazılabilir.
 
 ## 3. Sonuçlar
 
@@ -63,10 +89,10 @@ Gizlilik: Kullanıcı kimlikleri anonimdir (`u_...`). `user_mapping.csv` bu klas
 | Ortalama kümeleşme (yönsüz) | 0,016 | 0,0055 | 0,014 |
 | Transitivite (yönsüz) | 0,012 | 0,006 | 0,014 |
 | Derece assortativity | −0,205 | −0,201 | −0,175 |
-| Louvain topluluk sayısı | 537 | 463 | 508 |
-| Modülerlik (tüm ağ) | 0,933 | 0,980 | 0,943 |
-| Modülerlik (en büyük bileşen) | 0,903 | 0,900 | 0,884 |
-| Toplam ağırlık | 9.186 | 1.093,6 | 3.432,4 |
+| Louvain topluluk sayısı | 571 (yanıt sayısıyla 539) | 463 | 508 |
+| Modülerlik (tüm ağ) | 0,935 (yanıt sayısıyla 0,933) | 0,980 | 0,942 |
+| Modülerlik (en büyük bileşen) | 0,911 (yanıt sayısıyla 0,903) | 0,900 | 0,884 |
+| Toplam ağırlık | 4.815,1 Σ\|skor\| (yanıt sayısıyla 9.186) | 1.093,6 | 3.432,4 |
 
 Gdir'de 5.586 düğüm var, veride 5.678 kullanıcı. Aradaki 92 kullanıcı yalnızca kendi yorumlarına yanıt yazdığı için self-loop çıkarılınca izole kalıp ağdan düştü.
 
@@ -102,7 +128,7 @@ Yani iki ayrı kutuplaşma biçimi ayırt edilebiliyor: dağınık toplu tepki v
 
 1. **Düğüm tanımı:** Ön bildirimin metin kısmı düğüm özniteliği olarak Louvain etiketi, yöntem kısmı ise fandom etiketli düğümler diyor. Şematik çizim ve uygulama kullanıcı bazlıdır. Veri ön işleme aşaması bilerek kullanıcı fandomu tahmini yapmamıştır (yalnızca metindeki anahtar sözcükler `matched_keywords` olarak tutuluyor). Dolayısıyla bu bölümdeki ağ **kullanıcı-kullanıcı** ağıdır. Fandom bazlı topluluk ağı istenirse ayrıca kurulması gerekir.
 2. **Assortativity:** Ön bildirim fandom etiketine göre eş seçimlilik öngörüyor, uygulanan ise **derece assortativity**'dir.
-3. **Kenar ağırlığı:** Ön bildirimdeki "yanıt sayısı ve duygu yoğunluğu" tanımı `W`, `W+`, `W-` olarak somutlaştırıldı.
+3. **Kenar ağırlığı:** Ön bildirimdeki "yanıt sayısı ve duygu yoğunluğu" tanımı `W` (yanıt sayısı) ile `W_abs`, `W+`, `W-` (duygu yoğunluğu) olarak somutlaştırıldı. Gdir'de iki ağırlığın sonuçları yan yana verilir (ekisiz sütun |skor|, `_sayi` sütunu yanıt sayısı).
 4. **Görevdeki "6 merkeziyet ölçütü":** Kesin liste belge yazılırken kesinleşmemişti. Tabloda in-degree, out-degree, betweenness, closeness, PageRank ve eigenvector bulunuyor, ek olarak HITS ve strength sütunları var. Görev tanımındaki liste farklıysa raporda yalnızca istenen altısı kullanılmalıdır.
 
 ---

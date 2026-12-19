@@ -1,0 +1,10 @@
+﻿graph,model,gamma_avg_clustering,lambda,sigma_avg_clustering,gamma_transitivity,sigma_transitivity,note,small_world_verdict
+Gdir,ER_bagli,53.3793998826501,0.787575559234455,67.7768618601323,24.548180756800477,31.16930238498257,,yollar rastgeleden kisa ama yuksek kumelenme yok -> kucuk dunya degil
+Gdir,konfig_bagli,3.6413593482947597,1.6821167765515213,2.1647482499757524,1.2634408602150538,0.7511017533546108,,yollar rastgeleye gore uzun -> kucuk dunya degil
+Gdir,WS,,,,,,<k>=2m/n=2.37: en yakin cift k=2. k=2 halka kafesinde C=0 oldugu icin WS ve kafes tabanli omega tanimsiz; WS karsilastirmasi yapilmadi.,uygulanamadi
+Gpos,ER_bagli,14.908810487757856,0.5901178338957396,25.264124605988275,8.386785749975566,14.212052692271829,,yollar rastgeleden kisa ama yuksek kumelenme yok -> kucuk dunya degil
+Gpos,konfig_bagli,8.46903567093875,1.5939597540008625,5.313205461857707,3.636363636363637,2.281339680776952,,yollar rastgeleye gore uzun -> kucuk dunya degil
+Gpos,WS,,,,,,<k>=2m/n=2.03: en yakin cift k=2. k=2 halka kafesinde C=0 oldugu icin WS ve kafes tabanli omega tanimsiz; WS karsilastirmasi yapilmadi.,uygulanamadi
+Gneg,ER_bagli,5.4161221910809605,0.5908641940922377,9.166441705613776,2.2515511597444906,3.8106068742304076,,yollar rastgeleden kisa ama yuksek kumelenme yok -> kucuk dunya degil
+Gneg,konfig_bagli,0.6631260318752855,1.3921166447954676,0.4763437276283075,0.24347826086956528,0.17489788788879654,,yollar rastgele olceginde (lambda<=1.5) ama yuksek kumelenme yok -> kucuk dunya degil
+Gneg,WS,,,,,,<k>=2m/n=2.23: en yakin cift k=2. k=2 halka kafesinde C=0 oldugu icin WS ve kafes tabanli omega tanimsiz; WS karsilastirmasi yapilmadi.,uygulanamadi
