@@ -67,6 +67,10 @@ def interaction_rates(replies, group_of, base, keep_within=True):
     grubu olan yanitlar kullanilir."""
     r = replies.assign(src=replies.user_id.map(group_of), dst=replies.target_user_id.map(group_of))
     r = r.dropna(subset=["src", "dst"])
+    # map() eslesmeyenlere NaN verdigi icin tamsayi topluluk numaralari float'a
+    # (9 -> 9.0) doner; ozgun turu geri yukle (yoksa GEXF'te "9" ve "9.0" ayri dugum olur).
+    if pd.api.types.is_integer_dtype(group_of):
+        r = r.astype({"src": group_of.dtype, "dst": group_of.dtype})
     if not keep_within:
         r = r[r.src != r.dst]
     t = (r.groupby(["src", "dst"]).sentiment.value_counts().unstack(fill_value=0)
@@ -263,6 +267,9 @@ def meta_gexf(t, node_attrs, path, min_n=1):
     for n, a in node_attrs.iterrows():
         H.add_node(str(n), **{k: (v.item() if hasattr(v, "item") else v) for k, v in a.items()})
     for r in t[(~t.within) & (t.n >= min_n)].itertuples():
+        missing = {str(r.src), str(r.dst)} - set(H.nodes)
+        if missing:
+            raise ValueError(f"Kenar ucu dugum listesinde yok (tur uyusmazligi?): {missing}")
         H.add_edge(str(r.src), str(r.dst), weight=int(r.n), n_pos=int(r.n_pos), n_neg=int(r.n_neg),
                    neg_rate=float(r.neg_rate), neg_wilson_lo=float(r.neg_wilson_lo),
                    pos_wilson_lo=float(r.pos_wilson_lo), relation=r.relation)

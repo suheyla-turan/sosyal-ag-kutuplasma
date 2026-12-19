@@ -25,7 +25,7 @@
 | `outputs/figures/fandom_ittifak_catisma_ag.png` | Fandom grupları arası yönlü ağ |
 | `outputs/figures/toplulukarasi_ag.png` | Louvain toplulukları arası yönlü ağ |
 | `outputs/figures/toplulukarasi_wilson_etkisi.png` | Ham oran ile Wilson alt sınırının karşılaştırması |
-| `outputs/graphs/topluluklar_arasi.gexf` | Topluluk düzeyi ağ (Gephi) |
+| `outputs/graphs/topluluklar_arasi.gexf` | Topluluk düzeyi ağ (Gephi): 41 düğüm (≥10 üyeli topluluklar), 84 yönlü kenar. 7 topluluk (13, 23, 27, 32, 34, 35, 39) diğer büyük topluluklara hiç yanıt yazmadığı/almadığı için izole görünür; bu gerçek bir durumdur. |
 
 ---
 
